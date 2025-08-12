@@ -1,0 +1,441 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "register": "Register"
+  },
+  "partners": {
+    "title": "Our Esteemed Partners",
+    "description": "Together with our partners, we celebrate and recognize excellence across diverse fields"
+  },
+  "register": {
+    "hero": {
+      "title": "Register for Awards",
+      "subtitle": "Nominate deserving individuals for recognition at the Sinhawalokanaya Awards. Select between adult and child categories based on the nominee's age."
+    },
+    "title": "Register for Awards",
+    "description": "Nominate deserving individuals for recognition at the Sinhawalokanaya Awards. Select between adult and child categories based on the nominee's age.",
+    "tabs": {
+      "adult": "Adult Nomination (18+)",
+      "child": "Child Nomination (Under 18)"
+    },
+    "form": {
+      "confirmation": {
+        "title": "Ready to Nominate?",
+        "message": "Welcome to the celebration of excellence. Your nomination can bring attention to a deserving individual."
+      },
+      "title": {
+        "adult": "Adult Nomination Form",
+        "child": "Child Nomination Form"
+      },
+      "name": {
+        "label": "Full Name",
+        "placeholder": "Enter nominee's full name"
+      },
+      "email": {
+        "label": "Email Address",
+        "placeholder": "Enter a valid email address"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Enter contact number"
+      },
+      "age": {
+        "label": "Age",
+        "placeholder": "Enter age"
+      },
+      "category": {
+        "label": "Category",
+        "placeholder": "Select a category",
+        "description": "Select the most appropriate category for your nomination"
+      },
+      "achievements": {
+        "label": "Achievements",
+        "placeholder": "Describe the nominee's achievements in detail",
+        "description": "Provide detailed information about the nominee's accomplishments, skills, and future goals"
+      },
+      "parentGuardianName": {
+        "label": "Parent/Guardian Name",
+        "placeholder": "Enter parent or guardian's full name"
+      },
+      "parentGuardianContact": {
+        "label": "Parent/Guardian Contact Number",
+        "placeholder": "Enter parent or guardian's contact number"
+      },
+      "documentUrl": {
+        "label": "Upload a supporting document (Optional)",
+        "placeholder": "Link to PDF, Word document, etc.",
+        "description": "Include any documents that verify the nominee's achievements (if applicable)"
+      },
+      "photoUrl": {
+        "label": "Upload a photo of the nominee (Optional)",
+        "placeholder": "Link to profile photo",
+        "description": "Upload a profile picture of the nominee (optional)"
+      },
+      "button": {
+        "submit": "Submit Nomination",
+        "submitting": "Submitting..."
+      },
+      "validation": {
+        "nameRequired": "Name is required",
+        "emailInvalid": "Please enter a valid email address",
+        "phoneInvalid": "Please enter a valid phone number",
+        "ageRequired": "Age is required",
+        "ageMax": "Please enter a valid age",
+        "categoryRequired": "Please select a category",
+        "achievementsRequired": "Achievements must be at least 50 characters"
+      }
+    },
+    "categories": {
+      "business_excellence": "Business Excellence",
+      "sustainable_leadership": "Sustainable Leadership",
+      "arts_entertainment": "Arts & Entertainment",
+      "educational_excellence": "Educational Excellence",
+      "agri_rural_development": "Agri & Rural Development",
+      "community_social_impact": "Community & Social Impact",
+      "special_recognition": "Special Recognition",
+      "health_service_excellence": "Health Service Excellence",
+      "bridal_beauty_excellence": "Bridal & Beauty Excellence",
+      "sports_leadership": "Sports Leadership",
+      "other": "Other"
+    },
+    "stats": {
+      "total": "Total Nominations",
+      "adults": "Adult Nominations",
+      "children": "Child Nominations",
+      "categories": "Categories"
+    },
+    "toast": {
+      "error": {
+        "title": "An error occurred",
+        "description": "An error occurred while submitting the nomination. Please try again."
+      }
+    }
+  },
+  "winners_showcase_title": "Our Distinguished Winners",
+  "winners_showcase_subtitle": "Celebrating those who exemplify excellence",
+  "adult_excellence_title": "Adult Excellence",
+  "business_leaders_title": "Business Leaders",
+  "business_leaders_subtitle": "Excellence in Innovation",
+  "community_leaders_title": "Community Leaders",
+  "community_leaders_subtitle": "Social Impact Excellence",
+  "educators_title": "Educators",
+  "educators_subtitle": "Educational Excellence",
+  "young_achievers_title": "Young Achievers",
+  "sports_stars_title": "Sports Stars",
+  "sports_stars_subtitle": "Athletic Excellence",
+  "young_artists_title": "Young Artists",
+  "young_artists_subtitle": "Creative Excellence",
+  "young_scholars_title": "Young Scholars",
+  "young_scholars_subtitle": "Academic Excellence",
+  "young_leaders_title": "Young Leaders",
+  "young_leaders_subtitle": "Community Impact",
+
+  "registration_cta_title": "Ready to Nominate?",
+  "registration_cta_subtitle": "Join us in celebrating greatness. Your nomination can shine a spotlight on a deserving individual.",
+  "registration_cta_button": "Register Now",
+  "hero": {
+    "title": "Sinhawalokanaya Awards 2025",
+    "subtitle": "Celebrating Excellence, Inspiring Generations",
+    "description": "An annual ceremony honoring outstanding individuals and organizations for their significant contributions to society. Join us in recognizing the leaders of today and tomorrow.",
+    "cta": {
+      "nominate": "Nominate Now",
+      "learn": "Learn More"
+    }
+  },
+  "showcase": {
+    "title": "A Legacy of Excellence",
+    "subtitle": "We honor exceptional talent and dedication across two main categories: recognizing both seasoned leaders and promising young achievers who are shaping the future."
+  },
+  "adult": {
+    "title": "Adult Awards",
+    "description": "Recognizing individuals over 18 who have demonstrated outstanding leadership, innovation, and impact in their respective fields.",
+    "features": [
+      "Proven track record of success",
+      "Significant contributions to the community",
+      "Inspirational leadership qualities",
+      "Commitment to ethical practices"
+    ],
+    "cta": "Nominate an Adult"
+  },
+  "child": {
+    "title": "Child Awards",
+    "description": "Celebrating the remarkable achievements of young talents under 18 who show exceptional promise and have already made a positive impact.",
+    "features": [
+      "Exceptional talent in academics, arts, or sports",
+      "Inspiring dedication and passion",
+      "Positive influence on peers and community",
+      "Potential for future leadership"
+    ],
+    "cta": "Nominate a Child"
+  },
+  "stats": {
+    "title": "Our Journey in Numbers",
+    "subtitle": "A testament to our enduring commitment to celebrating excellence and fostering a culture of achievement.",
+    "winners": "Past Winners",
+    "categories": "Award Categories",
+    "years": "Years of Legacy",
+    "nominations": "Nominations Received"
+  },
+  "about": {
+    "hero": {
+      "title": "About Sinhawalokanaya",
+      "p1": "For over two decades, Sinhawalokanaya Awards has been the premier platform for recognizing and celebrating excellence across diverse fields. Our mission is to honor those who demonstrate outstanding achievement, innovation, and positive impact in their respective domains.",
+      "p2": "From business leaders and educators to young achievers and community champions, we celebrate the spirit of excellence that drives progress and inspires future generations.",
+      "counter1_label": "Years of Excellence",
+      "counter2_label": "Award Recipients",
+      "image_alt": "Award Ceremony Excellence"
+    },
+    "mission_vision": {
+      "title": "Our Mission & Vision",
+      "mission": {
+        "title": "Our Mission",
+        "description": "To recognize, celebrate, and honor individuals and organizations that demonstrate exceptional excellence, innovation, and positive impact in their respective fields, inspiring others to strive for greatness."
+      },
+      "vision": {
+        "title": "Our Vision",
+        "description": "To be the most prestigious and respected award platform that promotes excellence, fosters innovation, and creates a culture of achievement that benefits society as a whole."
+      }
+    },
+    "journey": {
+      "title": "Our Journey",
+      "subtitle": "25 Years of Celebrating Excellence",
+      "milestones": [
+        { "title": "Foundation", "description": "Sinhawalokanaya Awards established to recognize excellence" },
+        { "title": "First Youth Category", "description": "Introduced awards for young achievers under 18" },
+        { "title": "International Recognition", "description": "Gained recognition as premier award platform in Sri Lanka" },
+        { "title": "Digital Transformation", "description": "Launched online nomination and voting system" },
+        { "title": "Virtual Ceremonies", "description": "Adapted to virtual award ceremonies during pandemic" },
+        { "title": "25th Anniversary", "description": "Celebrating 25 years of honoring excellence" }
+      ]
+    },
+    "committee": {
+      "title": "Organizing Committee",
+      "subtitle": "Meet the dedicated team behind Sinhawalokanaya Awards",
+      "members": [
+        { "name": "Dr. Kumara Silva", "role": "Chairman", "experience": "20+ years in education" },
+        { "name": "Ms. Priya Fernando", "role": "Director", "experience": "Business excellence expert" },
+        { "name": "Prof. Ravi Perera", "role": "Advisory Board", "experience": "Arts & culture specialist" },
+        { "name": "Mr. Sunil Jayawardena", "role": "Operations Head", "experience": "Event management expert" }
+      ]
+    },
+    "guidelines": {
+      "title": "Nomination Guidelines",
+      "subtitle": "Important information for nominees and nominators",
+      "eligibility_title": "Eligibility Criteria",
+      "eligibility": [
+        "Must be a Sri Lankan citizen or resident",
+        "Demonstrated excellence in their field for minimum 3 years",
+        "Positive impact on society or community",
+        "No criminal record or ethical violations",
+        "Willingness to participate in award ceremonies"
+      ],
+      "deadlines_title": "Important Deadlines",
+      "deadlines": [
+        { "date": "March 31, 2024", "description": "Nomination submission deadline" },
+        { "date": "May 15, 2024", "description": "Finalist announcement" },
+        { "date": "June 30, 2024", "description": "Award ceremony" }
+      ]
+    }
+  },
+  "footer": {
+    "description": "Recognizing and celebrating excellence across diverse fields.",
+    "links": "Links",
+    "contact": "Contact Us",
+    "address": "123 Excellence Way, Colombo, Sri Lanka",
+    "email": "info@sinhawalokanaya.lk",
+    "phone": "+94 11 234 5678",
+    "copyright": " 2024 Sinhawalokanaya. All Rights Reserved."
+  },
+  "categories": {
+    "title": "Award Categories",
+    "subtitle": "Our awards span a diverse range of fields, recognizing excellence in every corner of society. Each category is designed to honor the unique contributions of its leaders."
+  },
+  "awards": {
+    "business": {
+      "title": "Business Excellence",
+      "description": "Honoring visionary leaders and companies driving economic growth and innovation."
+    },
+    "sustainable": {
+      "title": "Sustainable Leadership",
+      "description": "Recognizing efforts in environmental conservation and sustainable development."
+    },
+    "arts": {
+      "title": "Arts & Culture",
+      "description": "Celebrating creative minds who enrich our cultural landscape through their artistic expression."
+    },
+    "education": {
+      "title": "Educational Excellence",
+      "description": "Awarding educators and institutions that are transforming learning and empowering students."
+    },
+    "community": {
+      "title": "Community Impact",
+      "description": "Honoring individuals and groups dedicated to social welfare and community building."
+    },
+    "sports": {
+      "title": "Sports Achievement",
+      "description": "Recognizing athletes and teams who have shown exceptional skill and sportsmanship."
+    },
+    "learnMore": "Learn More"
+  },
+  "gallery": {
+    "title": "Event Gallery",
+    "subtitle": "Moments of Excellence Captured - Relive the inspiring moments from our award ceremonies and celebrations",
+    "filters": {
+      "all": "All",
+      "ceremony": "Ceremony",
+      "winners": "Winners",
+      "highlights": "Highlights"
+    },
+    "items": [
+      {
+        "title": "Award Ceremony Stage",
+        "description": "Main stage during the 2023 ceremony"
+      },
+      {
+        "title": "Business Excellence Winners",
+        "description": "Celebrating business achievements"
+      },
+      {
+        "title": "Trophy Presentation",
+        "description": "Memorable moment of recognition"
+      },
+      {
+        "title": "Group Celebration",
+        "description": "Award recipients group photo"
+      },
+      {
+        "title": "Celebration Moments",
+        "description": "Joy and celebration captured"
+      },
+      {
+        "title": "Recognition Moments",
+        "description": "Honoring exceptional achievements"
+      },
+      {
+        "title": "Leadership Recognition",
+        "description": "Community leaders honored"
+      },
+      {
+        "title": "Young Achievers",
+        "description": "Celebrating youth excellence"
+      },
+      {
+        "title": "Arts Excellence",
+        "description": "Creative achievements celebrated"
+      }
+    ],
+    "loadMore": "Load More",
+    "noImages": "No images found for the selected category."
+  },
+  "contact": {
+    "hero": {
+      "title": "Get In Touch",
+      "subtitle": "Ready to nominate or learn more? Contact us today and join us in celebrating excellence."
+    },
+    "form": {
+      "title": "Send us a Message",
+      "name": {
+        "label": "Full Name",
+        "placeholder": "Your Name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "your@email.com"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "+94 11 234 5678"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Your message..."
+      },
+      "button": {
+        "submit": "Send Message",
+        "submitting": "Sending..."
+      },
+      "validation": {
+        "nameRequired": "Name must be at least 2 characters",
+        "emailInvalid": "Please enter a valid email address",
+        "phoneInvalid": "Please enter a valid phone number",
+        "messageRequired": "Message must be at least 10 characters"
+      }
+    },
+    "info": {
+      "title": "Contact Information",
+      "address": {
+        "title": "Address",
+        "content": "123 Excellence Avenue\nColombo 03, Sri Lanka"
+      },
+      "phone": {
+        "title": "Phone",
+        "content": "+94 11 234 5678"
+      },
+      "email": {
+        "title": "Email",
+        "content": "info@sinhawalokanaya.com"
+      }
+    },
+    "socials": {
+      "title": "Connect with Us",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube"
+    },
+    "toast": {
+      "success": {
+        "title": "Message Sent!",
+        "description": "Thank you for your message. We will get back to you soon."
+      },
+      "error": {
+        "title": "Error",
+        "description": "Failed to send message. Please try again."
+      }
+    },
+    "additionalInfo": {
+      "title": "Need More Information?",
+      "description": "Whether you're interested in nominating someone for an award, want to become a partner, or simply need more information about our categories and processes, we're here to help. Our team is dedicated to supporting you through every step of the nomination process.",
+      "officeHours": {
+        "title": "Office Hours",
+        "hours": "Monday - Friday<br />9:00 AM - 5:00 PM"
+      }
+    }
+  },
+  "video": {
+    "title": "Event Highlights Video",
+    "subtitle": "Experience the best moments from our award ceremonies",
+    "comingSoon": "Award Ceremony Highlights Coming Soon"
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "categories": "Categories",
+    "contactUs": "Contact Us",
+    "email": "info@sinhawalokanaya.lk",
+    "phone": "+94 11 2 345 678",
+    "address": "123/1, Colombo 07, Sri Lanka",
+    "newsletter": {
+      "title": "Stay Updated",
+      "subtitle": "Subscribe to our newsletter for the latest updates and news",
+      "placeholder": "Your email address",
+      "button": "Subscribe"
+    },
+    "followUs": "Follow Us",
+    "copyright": "©2025 Fuchsius. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "madeWith": "Made with",
+    "inSriLanka": "in Sri Lanka"
+  },
+  "category": {
+    "business": "Business Excellence",
+    "arts": "Arts & Entertainment",
+    "education": "Educational Excellence",
+    "sports": "Sports Achievement",
+    "community": "Community Service",
+    "youngTalent": "Young Talent"
+  }
+}
